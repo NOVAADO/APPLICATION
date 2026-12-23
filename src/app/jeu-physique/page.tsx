@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import { BUY_URL, BUY_CTA_LABEL } from "@/lib/demo";
+import { GAME_URL, GAME_CTA_LABEL } from "@/lib/demo";
 
 /**
  * Page Jeu Physique
@@ -77,27 +77,6 @@ export default function JeuPhysiquePage() {
           </p>
         </div>
 
-        {/* Ce que tu reçois */}
-        <section className="mb-8">
-          <h2 className="text-sm font-semibold text-eclipse-muted uppercase tracking-wide mb-4">
-            Ce que tu reçois
-          </h2>
-          <div className="grid grid-cols-3 gap-3">
-            <div className="p-4 rounded-xl bg-eclipse-card border border-eclipse-muted/20 text-center">
-              <p className="text-2xl font-bold text-souffle">49</p>
-              <p className="text-xs text-eclipse-muted mt-1">cartes</p>
-            </div>
-            <div className="p-4 rounded-xl bg-eclipse-card border border-eclipse-muted/20 text-center">
-              <p className="text-2xl font-bold text-atterris">7</p>
-              <p className="text-xs text-eclipse-muted mt-1">catégories</p>
-            </div>
-            <div className="p-4 rounded-xl bg-eclipse-card border border-eclipse-muted/20 text-center">
-              <p className="text-2xl font-bold text-eclipse-accent">1</p>
-              <p className="text-xs text-eclipse-muted mt-1">Pass Éclipse</p>
-            </div>
-          </div>
-        </section>
-
         {/* Pourquoi les deux */}
         <section className="mb-8">
           <h2 className="text-sm font-semibold text-eclipse-muted uppercase tracking-wide mb-4">
@@ -122,19 +101,19 @@ export default function JeuPhysiquePage() {
           </p>
         </section>
 
-        {/* Prix et CTA */}
+        {/* Lien vers le site officiel */}
         <div className="mt-auto space-y-4">
           <p className="text-center text-eclipse-muted text-sm">
-            34,99 $ CAD • Conçu au Québec
+            Conçu au Québec
           </p>
 
           <a
-            href={BUY_URL}
+            href={GAME_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="block w-full py-3.5 rounded-xl bg-gradient-to-r from-souffle to-atterris text-eclipse-bg font-semibold text-center touch-feedback hover:opacity-90 transition-opacity"
           >
-            {BUY_CTA_LABEL}
+            {GAME_CTA_LABEL}
           </a>
 
           <button
@@ -149,7 +128,7 @@ export default function JeuPhysiquePage() {
       {/* Note légale */}
       <footer className="mt-6 pt-4 border-t border-eclipse-muted/20">
         <p className="text-eclipse-muted/60 text-xs text-center">
-          L&apos;aperçu est gratuit. Le jeu physique déverrouille les 49 cartes dans l&apos;app.
+          L&apos;aperçu est gratuit.
         </p>
       </footer>
     </div>

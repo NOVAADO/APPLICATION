@@ -13,18 +13,15 @@
 import demoCardsData from "@/data/demo-cards.json";
 
 /**
- * Lien principal vers la page d'achat / campagne.
- * Pendant la campagne La Ruche, pointe vers la collecte.
- * Après la campagne, remettre : "https://novaado.ca/eclipse"
+ * Lien vers le site officiel, pour découvrir le jeu physique.
+ * Aucun suivi de provenance n'est ajouté à l'adresse.
  */
-export const BUY_URL =
-  "https://laruchequebec.com/fr/projets/80cd4414-6656-4da8-8f55-b268f6a1818e";
+export const GAME_URL = "https://www.novaado.ca";
 
 /**
- * Label du CTA principal d'achat
- * Après la campagne, remettre : "Voir sur novaado.ca"
+ * Libellé du lien vers le site officiel
  */
-export const BUY_CTA_LABEL = "Soutenir sur La Ruche";
+export const GAME_CTA_LABEL = "Découvrir le jeu";
 
 /**
  * Codes whitelistés — source de vérité unique.

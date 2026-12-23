@@ -7,8 +7,8 @@ import {
   PROMO_THRESHOLD,
   PROMO_MAX_SHOWS,
   PROMO_COOLDOWN_MS,
-  BUY_URL,
-  BUY_CTA_LABEL,
+  GAME_URL,
+  GAME_CTA_LABEL,
 } from "@/lib/demo";
 import { getViewedCards } from "@/components/DemoCompletionCard";
 
@@ -86,8 +86,8 @@ export function GamePromoCard() {
 
   const handleViewGame = () => {
     handleDismiss();
-    // Ouvrir La Ruche dans un nouvel onglet
-    window.open(BUY_URL, "_blank", "noopener,noreferrer");
+    // Ouvrir le site officiel dans un nouvel onglet
+    window.open(GAME_URL, "_blank", "noopener,noreferrer");
   };
 
   if (!isVisible) {
@@ -151,9 +151,7 @@ export function GamePromoCard() {
             Éclipse existe aussi en version cartes.
           </p>
           <p className="text-eclipse-muted text-sm mb-6">
-            49 cartes physiques, mêmes techniques.
-            <br />
-            La campagne est en cours sur La Ruche.
+            49 cartes physiques.
           </p>
 
           {/* Actions */}
@@ -162,7 +160,7 @@ export function GamePromoCard() {
               onClick={handleViewGame}
               className="w-full py-3 rounded-xl bg-gradient-to-r from-souffle to-atterris text-eclipse-bg font-semibold touch-feedback hover:opacity-90 transition-opacity"
             >
-              {BUY_CTA_LABEL}
+              {GAME_CTA_LABEL}
             </button>
             <button
               onClick={handleDismiss}

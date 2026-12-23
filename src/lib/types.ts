@@ -121,8 +121,6 @@ export interface HistoryEntry {
 export interface EclipseStore {
   favorites: string[]; // IDs des techniques
   history: HistoryEntry[];
-  isPremium: boolean;
-  premiumCode?: string;
   preferredLevel?: MoonPhase; // Niveau préféré de l'utilisateur
 }
 

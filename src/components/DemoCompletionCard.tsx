@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
-import { BUY_URL, BUY_CTA_LABEL, DEMO_CARD_COUNT } from "@/lib/demo";
+import { GAME_URL, GAME_CTA_LABEL, DEMO_CARD_COUNT } from "@/lib/demo";
 import { STORAGE_KEYS } from "@/lib/constants";
 
 /**
@@ -77,7 +77,7 @@ export function DemoCompletionCard() {
 
   const handleCTA = () => {
     handleDismiss();
-    window.open(BUY_URL, "_blank", "noopener,noreferrer");
+    window.open(GAME_URL, "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -101,7 +101,7 @@ export function DemoCompletionCard() {
           <span className="font-bold">{viewedCount} cartes</span> d&apos;Éclipse.
         </p>
         <p className="text-eclipse-muted text-sm mb-6">
-          Le jeu complet contient {49} cartes pour faire pause quand ça déborde.
+          Le jeu complet contient {49} cartes pour faire pause.
         </p>
 
         {/* CTA */}
@@ -109,7 +109,7 @@ export function DemoCompletionCard() {
           onClick={handleCTA}
           className="w-full py-3 rounded-xl bg-gradient-to-r from-souffle to-atterris text-eclipse-bg font-semibold touch-feedback hover:opacity-90 transition-opacity mb-3"
         >
-          {BUY_CTA_LABEL}
+          {GAME_CTA_LABEL}
         </button>
 
         {/* Fermer */}

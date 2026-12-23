@@ -105,7 +105,7 @@ export function Onboarding() {
         <p id="onboarding-desc" className="text-eclipse-muted mb-4">
           Essaie 7 cartes tirées du jeu complet (49 au total).
           <br />
-          Quand ça monte, tu piges une carte et tu fais ce qu&apos;elle dit.
+          Tu piges une carte et tu fais ce qu&apos;elle dit.
         </p>
 
         {/* Comment ça marche - micro-pauses */}

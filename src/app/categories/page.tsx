@@ -141,7 +141,7 @@ export default function CategoriesPage() {
               {/* Description */}
               <p className="text-eclipse-muted text-sm">
                 {isCarteBlanche
-                  ? "Disponible dans la boîte Éclipse"
+                  ? "Dans le jeu complet"
                   : category.description}
               </p>
             </button>
