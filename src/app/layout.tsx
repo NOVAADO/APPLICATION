@@ -5,23 +5,23 @@ import { BottomNav } from "@/components/BottomNav";
 import { Onboarding } from "@/components/Onboarding";
 
 export const metadata: Metadata = {
-  title: "NOVA ADO – Le jeu Éclipse | 49 cartes pour faire pause",
+  title: "Éclipse — Démonstration gratuite",
   description:
-    "49 cartes simples pour aider les ados à gérer leurs émotions et faire pause quand ça déborde.",
+    "Découvre gratuitement 7 cartes du jeu Éclipse. Des gestes simples pour faire pause, à ton rythme. Sans inscription.",
   manifest: "/manifest.json",
   metadataBase: new URL("https://eclipse.novaado.ca"),
   openGraph: {
-    title: "NOVA ADO – Le jeu Éclipse | 49 cartes pour faire pause",
+    title: "Éclipse — Démonstration gratuite",
     description:
-      "49 cartes simples pour aider les ados à gérer leurs émotions et faire pause quand ça déborde.",
+      "Découvre gratuitement 7 cartes du jeu Éclipse. Des gestes simples pour faire pause, à ton rythme. Sans inscription.",
     url: "https://eclipse.novaado.ca",
     siteName: "Éclipse – NOVA ADO",
     images: [
       {
-        url: "/og-eclipse-v2.png",
+        url: "/og-eclipse-49-cartes.png",
         width: 1200,
         height: 630,
-        alt: "Le jeu Éclipse par NOVA ADO — 49 cartes pour faire pause",
+        alt: "Éclipse — 49 cartes pour faire pause. NOVA ADO",
         type: "image/png",
       },
     ],
@@ -30,10 +30,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "NOVA ADO – Le jeu Éclipse",
+    title: "Éclipse — Démonstration gratuite",
     description:
-      "49 cartes pour faire pause quand les émotions débordent.",
-    images: ["/og-eclipse-v2.png"],
+      "Découvre gratuitement 7 cartes du jeu Éclipse. Des gestes simples pour faire pause, à ton rythme. Sans inscription.",
+    images: ["/og-eclipse-49-cartes.png"],
   },
   appleWebApp: {
     capable: true,

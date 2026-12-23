@@ -1,7 +1,7 @@
 {
   "name": "Éclipse - NOVA ADO",
   "short_name": "Éclipse",
-  "description": "T'as besoin d'un reset ? Une technique. 2 à 5 minutes. Pas de blabla.",
+  "description": "Tire une carte, fais une courte pause. 7 cartes à essayer gratuitement.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0F172A",
@@ -23,5 +23,5 @@
       "purpose": "any maskable"
     }
   ],
-  "categories": ["health", "lifestyle", "utilities"]
+  "categories": ["lifestyle", "utilities"]
 }
